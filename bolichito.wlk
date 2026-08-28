@@ -2,15 +2,19 @@ import cosas.*
 import personas.*
 
 object bolichito { 
-    var objetoEnMostrador = 0
-    var objetoEnVidriera = 0
+    var objetoEnMostrador = remera
+    var objetoEnVidriera = pelota
     
     method ponerEnMostrador(){
-
-  }
+        
+    }
     method ponerEnVidriera(){
 
-  }
+    }
+    method esBrillante() {
+      return objetoEnMostrador.esBrillante() and objetoEnVidriera.esBrillante()
+    }
+  
     method esMonocromatico(){
         return objetoEnMostrador.color() == objetoEnVidriera.color()
     }
@@ -22,6 +26,9 @@ object bolichito {
     }
     method tieneAlgoExhibidoDe(color){
         return objetoEnMostrador.color() == color or objetoEnVidriera.color() == color 
+    }
+    method puedeOfrecerleAlgoA(persona) {
+      return persona.leGusta(objetoEnMostrador) or persona.leGusta(objetoEnVidriera)
     }
 
 }
