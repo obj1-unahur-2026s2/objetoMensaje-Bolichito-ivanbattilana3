@@ -5,11 +5,11 @@ object bolichito {
     var objetoEnMostrador = remera
     var objetoEnVidriera = pelota
     
-    method ponerEnMostrador(){
-        
+    method ponerEnMostrador(objeto){
+        objetoEnMostrador = objeto
     }
-    method ponerEnVidriera(){
-
+    method ponerEnVidriera(objeto){
+        objetoEnVidriera = objeto
     }
     method esBrillante() {
       return objetoEnMostrador.esBrillante() and objetoEnVidriera.esBrillante()

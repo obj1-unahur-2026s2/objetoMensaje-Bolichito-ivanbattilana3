@@ -57,6 +57,9 @@ object bilioteca {
 object muñeco {
     var peso = 0
 
+    method cambiarPeso(nuevoPeso){
+        peso = nuevoPeso
+    }
     method color(){
         return celeste
     }
@@ -73,14 +76,75 @@ object muñeco {
 object placa {
     var peso = 0
     var color = "blanco"
+    method cambiarColor(nuevoColor){
+        color = nuevoColor
+    }
     method material(){
         return cobre
+    }
+    method cambiarPeso(nuevoPeso){
+        peso = nuevoPeso
+    }
+    method esDeColorFuerte(){
+        return color.esFuerte()
+    }
+    method esDeMaterialQueBrilla(){
+        return self.material().esBrillante()
+    }
+    
+}
+object arito {
+    method peso(){
+        return 180
+    }
+    method material() {
+      return cobre
+    }
+    method color() {
+      return celeste
+    }
+    method esDeColorFuerte(){
+        return self.color().esFuerte()
     }
     method esDeMaterialQueBrilla(){
         return self.material().esBrillante()
     }
 }
+object banquito {
+    var color = naranja
 
+    method cambiarColor(nuevoColor){
+        color = nuevoColor
+    }
+    method peso(){
+        return 1700
+    }
+    method material() {
+      return madera
+    }
+    method esDeColorFuerte(){
+        return color.esFuerte()
+    }
+    method esDeMaterialQueBrilla(){
+        return self.material().esBrillante()
+    }
+}
+object cajita {
+    var objetoDentro = remera
+
+    method peso() {
+        return 400 + objetoDentro.peso()
+    }
+    method color() {
+        return rojo
+    }
+    method material() {
+        return cobre
+    }
+    method ponerDentro(objeto) {
+        objetoDentro = objeto
+    }
+}
 
 
 
@@ -104,6 +168,11 @@ object celeste{
 object pardo{
     method esFuerte(){
         return false
+    }
+}
+object naranja{
+    method esFuerte(){
+        return true
     }
 }
 
